@@ -1,1 +1,1 @@
-Welcome to the Scuttle wiki!
+Welcome to the SCUTTLE Wiki.
