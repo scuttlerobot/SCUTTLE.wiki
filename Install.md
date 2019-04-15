@@ -17,6 +17,17 @@ cd pygame
 sudo python3 setup.py install
 ```
 ### Test PyGame Installation
+Run ```python3 -c "import pygame"```.
+
+Your installation was successful if you get an output similar to:
+```
+debian@scuttle:~$ python3 -c "import pygame"
+
+pygame 1.9.4
+Hello from the pygame community. https://www.pygame.org/contribute.html
+```
+
+Another way to test your installation of pygame:
 
 Run ```python3```.
 
